@@ -1,8 +1,8 @@
 {
     "pr": 1007,
-    "sha": "d61778b8358cd5ce26cfb1b970a76f9064f488a7",
+    "sha": "985240bd065bb18d6ff5074f7c36ff15181cd769",
     "title": "feat(editor): 完善 npm 项目模板与安装提示",
-    "builtAt": "2026-12-10T16:45:33Z",
+    "builtAt": "2026-12-10T17:00:58Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1007/",
     "apps": [
         "engine",
