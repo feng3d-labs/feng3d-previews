@@ -1,0 +1,988 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "name": "advanced",
+      "items": [
+        {
+          "name": "TerrainMergeTest",
+          "path": "src/advanced/TerrainMergeTest.html"
+        },
+        {
+          "name": "TerrainTest",
+          "path": "src/advanced/TerrainTest.html"
+        }
+      ]
+    },
+    {
+      "name": "animator",
+      "items": [
+        {
+          "name": "SceneLoadTest",
+          "path": "src/animator/SceneLoadTest.html"
+        },
+        {
+          "name": "SkinningTest",
+          "path": "src/animator/SkinningTest.html"
+        }
+      ]
+    },
+    {
+      "name": "away3d",
+      "items": [
+        {
+          "name": "Basic_Shading",
+          "path": "src/away3d/Basic_Shading.html"
+        },
+        {
+          "name": "Basic_SkyBox",
+          "path": "src/away3d/Basic_SkyBox.html"
+        },
+        {
+          "name": "Basic_View",
+          "path": "src/away3d/Basic_View.html"
+        },
+        {
+          "name": "DebugShadowMap",
+          "path": "src/away3d/DebugShadowMap.html"
+        }
+      ]
+    },
+    {
+      "name": "base",
+      "items": [
+        {
+          "name": "BenchmarkTest",
+          "path": "src/base/BenchmarkTest.html"
+        },
+        {
+          "name": "BillboardTest",
+          "path": "src/base/BillboardTest.html"
+        },
+        {
+          "name": "Container3DTest",
+          "path": "src/base/Container3DTest.html"
+        },
+        {
+          "name": "FogTest",
+          "path": "src/base/FogTest.html"
+        },
+        {
+          "name": "FPSControllerTest",
+          "path": "src/base/FPSControllerTest.html"
+        },
+        {
+          "name": "MousePickTest",
+          "path": "src/base/MousePickTest.html"
+        },
+        {
+          "name": "PoolVerify",
+          "path": "src/base/PoolVerify.html"
+        },
+        {
+          "name": "PrefabTest",
+          "path": "src/base/PrefabTest.html"
+        },
+        {
+          "name": "RefTest",
+          "path": "src/base/RefTest.html"
+        },
+        {
+          "name": "ScriptTest",
+          "path": "src/base/ScriptTest.html"
+        },
+        {
+          "name": "SkyBoxTest",
+          "path": "src/base/SkyBoxTest.html"
+        }
+      ]
+    },
+    {
+      "name": "font",
+      "items": [
+        {
+          "name": "GeometryFontTest",
+          "path": "src/font/GeometryFontTest.html"
+        }
+      ]
+    },
+    {
+      "name": "gameplay",
+      "items": [
+        {
+          "name": "FogOfWarTest",
+          "path": "src/gameplay/FogOfWarTest.html"
+        }
+      ]
+    },
+    {
+      "name": "geometry",
+      "items": [
+        {
+          "name": "GeometryTest",
+          "path": "src/geometry/GeometryTest.html"
+        },
+        {
+          "name": "PrimitiveTest",
+          "path": "src/geometry/PrimitiveTest.html"
+        }
+      ]
+    },
+    {
+      "name": "lights",
+      "items": [
+        {
+          "name": "PointLightTest",
+          "path": "src/lights/PointLightTest.html"
+        }
+      ]
+    },
+    {
+      "name": "material",
+      "items": [
+        {
+          "name": "ColorMaterialTest",
+          "path": "src/material/ColorMaterialTest.html"
+        },
+        {
+          "name": "PointMaterialTest",
+          "path": "src/material/PointMaterialTest.html"
+        },
+        {
+          "name": "SegmentMaterialTest",
+          "path": "src/material/SegmentMaterialTest.html"
+        },
+        {
+          "name": "StandardMaterialTest",
+          "path": "src/material/StandardMaterialTest.html"
+        },
+        {
+          "name": "TextureMaterialTest",
+          "path": "src/material/TextureMaterialTest.html"
+        },
+        {
+          "name": "ToonMaterialTest",
+          "path": "src/material/ToonMaterialTest.html"
+        }
+      ]
+    },
+    {
+      "name": "particlesystem",
+      "items": [
+        {
+          "name": "ParticleAdditiveTest",
+          "path": "src/particlesystem/ParticleAdditiveTest.html"
+        },
+        {
+          "name": "ParticleBasicTest",
+          "path": "src/particlesystem/ParticleBasicTest.html"
+        },
+        {
+          "name": "ParticleExplosionTest",
+          "path": "src/particlesystem/ParticleExplosionTest.html"
+        },
+        {
+          "name": "ParticleFireTest",
+          "path": "src/particlesystem/ParticleFireTest.html"
+        },
+        {
+          "name": "ParticlePortalTest",
+          "path": "src/particlesystem/ParticlePortalTest.html"
+        },
+        {
+          "name": "ParticleShapesTest",
+          "path": "src/particlesystem/ParticleShapesTest.html"
+        },
+        {
+          "name": "ParticleSmokeTest",
+          "path": "src/particlesystem/ParticleSmokeTest.html"
+        },
+        {
+          "name": "ParticleSnowTest",
+          "path": "src/particlesystem/ParticleSnowTest.html"
+        },
+        {
+          "name": "ParticleTrailTest",
+          "path": "src/particlesystem/ParticleTrailTest.html"
+        }
+      ]
+    },
+    {
+      "name": "physics",
+      "items": [
+        {
+          "name": "BodyTypesTest",
+          "path": "src/physics/BodyTypesTest.html"
+        },
+        {
+          "name": "BounceTest",
+          "path": "src/physics/BounceTest.html"
+        },
+        {
+          "name": "BoxFallTest",
+          "path": "src/physics/BoxFallTest.html"
+        },
+        {
+          "name": "CallbacksTest",
+          "path": "src/physics/CallbacksTest.html"
+        },
+        {
+          "name": "CollisionFilterTest",
+          "path": "src/physics/CollisionFilterTest.html"
+        },
+        {
+          "name": "CompoundTest",
+          "path": "src/physics/CompoundTest.html"
+        },
+        {
+          "name": "ConstraintsTest",
+          "path": "src/physics/ConstraintsTest.html"
+        },
+        {
+          "name": "ConvexTest",
+          "path": "src/physics/ConvexTest.html"
+        },
+        {
+          "name": "EventsTest",
+          "path": "src/physics/EventsTest.html"
+        },
+        {
+          "name": "FixedRotationTest",
+          "path": "src/physics/FixedRotationTest.html"
+        },
+        {
+          "name": "FrictionTest",
+          "path": "src/physics/FrictionTest.html"
+        },
+        {
+          "name": "HeightfieldTest",
+          "path": "src/physics/HeightfieldTest.html"
+        },
+        {
+          "name": "HingeTest",
+          "path": "src/physics/HingeTest.html"
+        },
+        {
+          "name": "ImpulsesTest",
+          "path": "src/physics/ImpulsesTest.html"
+        },
+        {
+          "name": "PileTest",
+          "path": "src/physics/PileTest.html"
+        },
+        {
+          "name": "RagdollTest",
+          "path": "src/physics/RagdollTest.html"
+        },
+        {
+          "name": "ShapesTest",
+          "path": "src/physics/ShapesTest.html"
+        },
+        {
+          "name": "SimpleFrictionTest",
+          "path": "src/physics/SimpleFrictionTest.html"
+        },
+        {
+          "name": "SPHTest",
+          "path": "src/physics/SPHTest.html"
+        },
+        {
+          "name": "SpringTest",
+          "path": "src/physics/SpringTest.html"
+        },
+        {
+          "name": "StacksTest",
+          "path": "src/physics/StacksTest.html"
+        },
+        {
+          "name": "TriggerTest",
+          "path": "src/physics/TriggerTest.html"
+        },
+        {
+          "name": "TrimeshTest",
+          "path": "src/physics/TrimeshTest.html"
+        },
+        {
+          "name": "VehicleTest",
+          "path": "src/physics/VehicleTest.html"
+        }
+      ]
+    },
+    {
+      "name": "renderer",
+      "items": [
+        {
+          "name": "Basic",
+          "path": "src/renderer/Basic.html"
+        },
+        {
+          "name": "DashedLine",
+          "path": "src/renderer/DashedLine.html"
+        }
+      ]
+    },
+    {
+      "name": "three.js",
+      "items": [
+        {
+          "name": "webgl_buffergeometry",
+          "path": "src/three.js/webgl_buffergeometry.html"
+        },
+        {
+          "name": "webgl_buffergeometry_custom_attributes_particles",
+          "path": "src/three.js/webgl_buffergeometry_custom_attributes_particles.html"
+        },
+        {
+          "name": "webgl_buffergeometry_drawrange",
+          "path": "src/three.js/webgl_buffergeometry_drawrange.html"
+        },
+        {
+          "name": "webgl_buffergeometry_indexed",
+          "path": "src/three.js/webgl_buffergeometry_indexed.html"
+        },
+        {
+          "name": "webgl_buffergeometry_instancing",
+          "path": "src/three.js/webgl_buffergeometry_instancing.html"
+        },
+        {
+          "name": "webgl_buffergeometry_lines",
+          "path": "src/three.js/webgl_buffergeometry_lines.html"
+        },
+        {
+          "name": "webgl_buffergeometry_lines_indexed",
+          "path": "src/three.js/webgl_buffergeometry_lines_indexed.html"
+        },
+        {
+          "name": "webgl_buffergeometry_points",
+          "path": "src/three.js/webgl_buffergeometry_points.html"
+        },
+        {
+          "name": "webgl_buffergeometry_points_interleaved",
+          "path": "src/three.js/webgl_buffergeometry_points_interleaved.html"
+        },
+        {
+          "name": "webgl_buffergeometry_selective_draw",
+          "path": "src/three.js/webgl_buffergeometry_selective_draw.html"
+        },
+        {
+          "name": "webgl_buffergeometry_uint",
+          "path": "src/three.js/webgl_buffergeometry_uint.html"
+        },
+        {
+          "name": "webgl_camera",
+          "path": "src/three.js/webgl_camera.html"
+        },
+        {
+          "name": "webgl_clipping",
+          "path": "src/three.js/webgl_clipping.html"
+        },
+        {
+          "name": "webgl_curves_lathe",
+          "path": "src/three.js/webgl_curves_lathe.html"
+        },
+        {
+          "name": "webgl_curves_parametric",
+          "path": "src/three.js/webgl_curves_parametric.html"
+        },
+        {
+          "name": "webgl_curves_tube",
+          "path": "src/three.js/webgl_curves_tube.html"
+        },
+        {
+          "name": "webgl_custom_attributes_points",
+          "path": "src/three.js/webgl_custom_attributes_points.html"
+        },
+        {
+          "name": "webgl_effects_anaglyph",
+          "path": "src/three.js/webgl_effects_anaglyph.html"
+        },
+        {
+          "name": "webgl_effects_ascii",
+          "path": "src/three.js/webgl_effects_ascii.html"
+        },
+        {
+          "name": "webgl_fog",
+          "path": "src/three.js/webgl_fog.html"
+        },
+        {
+          "name": "webgl_framebuffer_texture",
+          "path": "src/three.js/webgl_framebuffer_texture.html"
+        },
+        {
+          "name": "webgl_furnace_test",
+          "path": "src/three.js/webgl_furnace_test.html"
+        },
+        {
+          "name": "webgl_geometries",
+          "path": "src/three.js/webgl_geometries.html"
+        },
+        {
+          "name": "webgl_geometry_arch",
+          "path": "src/three.js/webgl_geometry_arch.html"
+        },
+        {
+          "name": "webgl_geometry_browser",
+          "path": "src/three.js/webgl_geometry_browser.html"
+        },
+        {
+          "name": "webgl_geometry_colors",
+          "path": "src/three.js/webgl_geometry_colors.html"
+        },
+        {
+          "name": "webgl_geometry_colors_lookuptable",
+          "path": "src/three.js/webgl_geometry_colors_lookuptable.html"
+        },
+        {
+          "name": "webgl_geometry_cone_array",
+          "path": "src/three.js/webgl_geometry_cone_array.html"
+        },
+        {
+          "name": "webgl_geometry_convex",
+          "path": "src/three.js/webgl_geometry_convex.html"
+        },
+        {
+          "name": "webgl_geometry_crystal",
+          "path": "src/three.js/webgl_geometry_crystal.html"
+        },
+        {
+          "name": "webgl_geometry_csg",
+          "path": "src/three.js/webgl_geometry_csg.html"
+        },
+        {
+          "name": "webgl_geometry_cube",
+          "path": "src/three.js/webgl_geometry_cube.html"
+        },
+        {
+          "name": "webgl_geometry_dna",
+          "path": "src/three.js/webgl_geometry_dna.html"
+        },
+        {
+          "name": "webgl_geometry_extrude_shapes",
+          "path": "src/three.js/webgl_geometry_extrude_shapes.html"
+        },
+        {
+          "name": "webgl_geometry_extrude_splines",
+          "path": "src/three.js/webgl_geometry_extrude_splines.html"
+        },
+        {
+          "name": "webgl_geometry_fractal_tree",
+          "path": "src/three.js/webgl_geometry_fractal_tree.html"
+        },
+        {
+          "name": "webgl_geometry_lissajous",
+          "path": "src/three.js/webgl_geometry_lissajous.html"
+        },
+        {
+          "name": "webgl_geometry_maze",
+          "path": "src/three.js/webgl_geometry_maze.html"
+        },
+        {
+          "name": "webgl_geometry_minecraft",
+          "path": "src/three.js/webgl_geometry_minecraft.html"
+        },
+        {
+          "name": "webgl_geometry_morph",
+          "path": "src/three.js/webgl_geometry_morph.html"
+        },
+        {
+          "name": "webgl_geometry_nurbs",
+          "path": "src/three.js/webgl_geometry_nurbs.html"
+        },
+        {
+          "name": "webgl_geometry_polyhedra",
+          "path": "src/three.js/webgl_geometry_polyhedra.html"
+        },
+        {
+          "name": "webgl_geometry_shapes",
+          "path": "src/three.js/webgl_geometry_shapes.html"
+        },
+        {
+          "name": "webgl_geometry_shapes_3d",
+          "path": "src/three.js/webgl_geometry_shapes_3d.html"
+        },
+        {
+          "name": "webgl_geometry_spiral",
+          "path": "src/three.js/webgl_geometry_spiral.html"
+        },
+        {
+          "name": "webgl_geometry_spline_editor",
+          "path": "src/three.js/webgl_geometry_spline_editor.html"
+        },
+        {
+          "name": "webgl_geometry_teapot",
+          "path": "src/three.js/webgl_geometry_teapot.html"
+        },
+        {
+          "name": "webgl_geometry_terrain",
+          "path": "src/three.js/webgl_geometry_terrain.html"
+        },
+        {
+          "name": "webgl_geometry_terrain_raycast",
+          "path": "src/three.js/webgl_geometry_terrain_raycast.html"
+        },
+        {
+          "name": "webgl_geometry_tower",
+          "path": "src/three.js/webgl_geometry_tower.html"
+        },
+        {
+          "name": "webgl_helpers",
+          "path": "src/three.js/webgl_helpers.html"
+        },
+        {
+          "name": "webgl_interactive_buffergeometry",
+          "path": "src/three.js/webgl_interactive_buffergeometry.html"
+        },
+        {
+          "name": "webgl_interactive_cubes",
+          "path": "src/three.js/webgl_interactive_cubes.html"
+        },
+        {
+          "name": "webgl_interactive_cubes_ortho",
+          "path": "src/three.js/webgl_interactive_cubes_ortho.html"
+        },
+        {
+          "name": "webgl_interactive_lines",
+          "path": "src/three.js/webgl_interactive_lines.html"
+        },
+        {
+          "name": "webgl_interactive_points",
+          "path": "src/three.js/webgl_interactive_points.html"
+        },
+        {
+          "name": "webgl_interactive_raycasting_points",
+          "path": "src/three.js/webgl_interactive_raycasting_points.html"
+        },
+        {
+          "name": "webgl_interactive_voxelpainter",
+          "path": "src/three.js/webgl_interactive_voxelpainter.html"
+        },
+        {
+          "name": "webgl_lensflares",
+          "path": "src/three.js/webgl_lensflares.html"
+        },
+        {
+          "name": "webgl_lights_color_cycle",
+          "path": "src/three.js/webgl_lights_color_cycle.html"
+        },
+        {
+          "name": "webgl_lights_flicker",
+          "path": "src/three.js/webgl_lights_flicker.html"
+        },
+        {
+          "name": "webgl_lights_hemisphere",
+          "path": "src/three.js/webgl_lights_hemisphere.html"
+        },
+        {
+          "name": "webgl_lights_hemisphere_dynamic",
+          "path": "src/three.js/webgl_lights_hemisphere_dynamic.html"
+        },
+        {
+          "name": "webgl_lights_multiple",
+          "path": "src/three.js/webgl_lights_multiple.html"
+        },
+        {
+          "name": "webgl_lights_orbit_ring",
+          "path": "src/three.js/webgl_lights_orbit_ring.html"
+        },
+        {
+          "name": "webgl_lights_physical",
+          "path": "src/three.js/webgl_lights_physical.html"
+        },
+        {
+          "name": "webgl_lights_spotlight",
+          "path": "src/three.js/webgl_lights_spotlight.html"
+        },
+        {
+          "name": "webgl_lights_spotlight_track",
+          "path": "src/three.js/webgl_lights_spotlight_track.html"
+        },
+        {
+          "name": "webgl_lights_spotlights",
+          "path": "src/three.js/webgl_lights_spotlights.html"
+        },
+        {
+          "name": "webgl_lines_colors",
+          "path": "src/three.js/webgl_lines_colors.html"
+        },
+        {
+          "name": "webgl_lines_dashed",
+          "path": "src/three.js/webgl_lines_dashed.html"
+        },
+        {
+          "name": "webgl_loader_gltf",
+          "path": "src/three.js/webgl_loader_gltf.html"
+        },
+        {
+          "name": "webgl_loader_gltf_pbr",
+          "path": "src/three.js/webgl_loader_gltf_pbr.html"
+        },
+        {
+          "name": "webgl_loader_obj",
+          "path": "src/three.js/webgl_loader_obj.html"
+        },
+        {
+          "name": "webgl_loader_ply",
+          "path": "src/three.js/webgl_loader_ply.html"
+        },
+        {
+          "name": "webgl_loader_stl",
+          "path": "src/three.js/webgl_loader_stl.html"
+        },
+        {
+          "name": "webgl_lod",
+          "path": "src/three.js/webgl_lod.html"
+        },
+        {
+          "name": "webgl_materials_blending",
+          "path": "src/three.js/webgl_materials_blending.html"
+        },
+        {
+          "name": "webgl_materials_blending_custom",
+          "path": "src/three.js/webgl_materials_blending_custom.html"
+        },
+        {
+          "name": "webgl_materials_bumpmap",
+          "path": "src/three.js/webgl_materials_bumpmap.html"
+        },
+        {
+          "name": "webgl_materials_channels",
+          "path": "src/three.js/webgl_materials_channels.html"
+        },
+        {
+          "name": "webgl_materials_cubemap",
+          "path": "src/three.js/webgl_materials_cubemap.html"
+        },
+        {
+          "name": "webgl_materials_cubemap_dynamic",
+          "path": "src/three.js/webgl_materials_cubemap_dynamic.html"
+        },
+        {
+          "name": "webgl_materials_cubemap_reflection_preset",
+          "path": "src/three.js/webgl_materials_cubemap_reflection_preset.html"
+        },
+        {
+          "name": "webgl_materials_cubemap_refraction",
+          "path": "src/three.js/webgl_materials_cubemap_refraction.html"
+        },
+        {
+          "name": "webgl_materials_emissive_colors",
+          "path": "src/three.js/webgl_materials_emissive_colors.html"
+        },
+        {
+          "name": "webgl_materials_envmap_compare",
+          "path": "src/three.js/webgl_materials_envmap_compare.html"
+        },
+        {
+          "name": "webgl_materials_envmaps",
+          "path": "src/three.js/webgl_materials_envmaps.html"
+        },
+        {
+          "name": "webgl_materials_glossiness_ramp",
+          "path": "src/three.js/webgl_materials_glossiness_ramp.html"
+        },
+        {
+          "name": "webgl_materials_metal_sphere",
+          "path": "src/three.js/webgl_materials_metal_sphere.html"
+        },
+        {
+          "name": "webgl_materials_normal",
+          "path": "src/three.js/webgl_materials_normal.html"
+        },
+        {
+          "name": "webgl_materials_normalmap",
+          "path": "src/three.js/webgl_materials_normalmap.html"
+        },
+        {
+          "name": "webgl_materials_specular_colors",
+          "path": "src/three.js/webgl_materials_specular_colors.html"
+        },
+        {
+          "name": "webgl_materials_texture_anisotropy",
+          "path": "src/three.js/webgl_materials_texture_anisotropy.html"
+        },
+        {
+          "name": "webgl_materials_texture_canvas",
+          "path": "src/three.js/webgl_materials_texture_canvas.html"
+        },
+        {
+          "name": "webgl_materials_texture_filters",
+          "path": "src/three.js/webgl_materials_texture_filters.html"
+        },
+        {
+          "name": "webgl_materials_texture_html",
+          "path": "src/three.js/webgl_materials_texture_html.html"
+        },
+        {
+          "name": "webgl_materials_texture_partialupdate",
+          "path": "src/three.js/webgl_materials_texture_partialupdate.html"
+        },
+        {
+          "name": "webgl_materials_texture_rotation",
+          "path": "src/three.js/webgl_materials_texture_rotation.html"
+        },
+        {
+          "name": "webgl_materials_toon",
+          "path": "src/three.js/webgl_materials_toon.html"
+        },
+        {
+          "name": "webgl_materials_video",
+          "path": "src/three.js/webgl_materials_video.html"
+        },
+        {
+          "name": "webgl_materials_wireframe",
+          "path": "src/three.js/webgl_materials_wireframe.html"
+        },
+        {
+          "name": "webgl_math_obb",
+          "path": "src/three.js/webgl_math_obb.html"
+        },
+        {
+          "name": "webgl_math_orientation_transform",
+          "path": "src/three.js/webgl_math_orientation_transform.html"
+        },
+        {
+          "name": "webgl_mirror",
+          "path": "src/three.js/webgl_mirror.html"
+        },
+        {
+          "name": "webgl_multiple_elements",
+          "path": "src/three.js/webgl_multiple_elements.html"
+        },
+        {
+          "name": "webgl_multiple_scenes_comparison",
+          "path": "src/three.js/webgl_multiple_scenes_comparison.html"
+        },
+        {
+          "name": "webgl_multiple_views",
+          "path": "src/three.js/webgl_multiple_views.html"
+        },
+        {
+          "name": "webgl_orbitcontrols_test",
+          "path": "src/three.js/webgl_orbitcontrols_test.html"
+        },
+        {
+          "name": "webgl_panorama_cube",
+          "path": "src/three.js/webgl_panorama_cube.html"
+        },
+        {
+          "name": "webgl_panorama_equirectangular",
+          "path": "src/three.js/webgl_panorama_equirectangular.html"
+        },
+        {
+          "name": "webgl_particles_aurora",
+          "path": "src/three.js/webgl_particles_aurora.html"
+        },
+        {
+          "name": "webgl_particles_bubbles",
+          "path": "src/three.js/webgl_particles_bubbles.html"
+        },
+        {
+          "name": "webgl_particles_explosion",
+          "path": "src/three.js/webgl_particles_explosion.html"
+        },
+        {
+          "name": "webgl_particles_fireworks",
+          "path": "src/three.js/webgl_particles_fireworks.html"
+        },
+        {
+          "name": "webgl_particles_galaxy",
+          "path": "src/three.js/webgl_particles_galaxy.html"
+        },
+        {
+          "name": "webgl_particles_magnetic",
+          "path": "src/three.js/webgl_particles_magnetic.html"
+        },
+        {
+          "name": "webgl_particles_nebula",
+          "path": "src/three.js/webgl_particles_nebula.html"
+        },
+        {
+          "name": "webgl_particles_orbit",
+          "path": "src/three.js/webgl_particles_orbit.html"
+        },
+        {
+          "name": "webgl_particles_rain",
+          "path": "src/three.js/webgl_particles_rain.html"
+        },
+        {
+          "name": "webgl_particles_smoke",
+          "path": "src/three.js/webgl_particles_smoke.html"
+        },
+        {
+          "name": "webgl_particles_snow",
+          "path": "src/three.js/webgl_particles_snow.html"
+        },
+        {
+          "name": "webgl_particles_sprites",
+          "path": "src/three.js/webgl_particles_sprites.html"
+        },
+        {
+          "name": "webgl_particles_swarm",
+          "path": "src/three.js/webgl_particles_swarm.html"
+        },
+        {
+          "name": "webgl_particles_vortex",
+          "path": "src/three.js/webgl_particles_vortex.html"
+        },
+        {
+          "name": "webgl_points_billboards",
+          "path": "src/three.js/webgl_points_billboards.html"
+        },
+        {
+          "name": "webgl_points_dynamic",
+          "path": "src/three.js/webgl_points_dynamic.html"
+        },
+        {
+          "name": "webgl_points_sprites",
+          "path": "src/three.js/webgl_points_sprites.html"
+        },
+        {
+          "name": "webgl_points_waves",
+          "path": "src/three.js/webgl_points_waves.html"
+        },
+        {
+          "name": "webgl_random_uv",
+          "path": "src/three.js/webgl_random_uv.html"
+        },
+        {
+          "name": "webgl_raycaster_drag",
+          "path": "src/three.js/webgl_raycaster_drag.html"
+        },
+        {
+          "name": "webgl_refraction",
+          "path": "src/three.js/webgl_refraction.html"
+        },
+        {
+          "name": "webgl_scene_auto_rotate",
+          "path": "src/three.js/webgl_scene_auto_rotate.html"
+        },
+        {
+          "name": "webgl_scene_clock_tower",
+          "path": "src/three.js/webgl_scene_clock_tower.html"
+        },
+        {
+          "name": "webgl_scene_fog_exp2",
+          "path": "src/three.js/webgl_scene_fog_exp2.html"
+        },
+        {
+          "name": "webgl_scene_galaxy_spiral",
+          "path": "src/three.js/webgl_scene_galaxy_spiral.html"
+        },
+        {
+          "name": "webgl_scene_particle_fountain",
+          "path": "src/three.js/webgl_scene_particle_fountain.html"
+        },
+        {
+          "name": "webgl_scene_pendulum",
+          "path": "src/three.js/webgl_scene_pendulum.html"
+        },
+        {
+          "name": "webgl_scene_solar",
+          "path": "src/three.js/webgl_scene_solar.html"
+        },
+        {
+          "name": "webgl_scene_spring",
+          "path": "src/three.js/webgl_scene_spring.html"
+        },
+        {
+          "name": "webgl_scene_terrain_heightmap",
+          "path": "src/three.js/webgl_scene_terrain_heightmap.html"
+        },
+        {
+          "name": "webgl_shadowmap",
+          "path": "src/three.js/webgl_shadowmap.html"
+        },
+        {
+          "name": "webgl_shadowmap_pointlight",
+          "path": "src/three.js/webgl_shadowmap_pointlight.html"
+        },
+        {
+          "name": "webgl_shadowmesh",
+          "path": "src/three.js/webgl_shadowmesh.html"
+        },
+        {
+          "name": "webgl_sprites",
+          "path": "src/three.js/webgl_sprites.html"
+        },
+        {
+          "name": "webgl_texture_canvas_animation",
+          "path": "src/three.js/webgl_texture_canvas_animation.html"
+        },
+        {
+          "name": "webgl_texture_checker_animated",
+          "path": "src/three.js/webgl_texture_checker_animated.html"
+        },
+        {
+          "name": "webgl_texture_gradient",
+          "path": "src/three.js/webgl_texture_gradient.html"
+        },
+        {
+          "name": "webgl_texture_noise_canvas",
+          "path": "src/three.js/webgl_texture_noise_canvas.html"
+        },
+        {
+          "name": "webgl_texture_plasma",
+          "path": "src/three.js/webgl_texture_plasma.html"
+        },
+        {
+          "name": "webgl_texture_procedural",
+          "path": "src/three.js/webgl_texture_procedural.html"
+        },
+        {
+          "name": "webgl_texture_water_canvas",
+          "path": "src/three.js/webgl_texture_water_canvas.html"
+        },
+        {
+          "name": "webgl_ubo",
+          "path": "src/three.js/webgl_ubo.html"
+        },
+        {
+          "name": "webgl_watch",
+          "path": "src/three.js/webgl_watch.html"
+        }
+      ]
+    },
+    {
+      "name": "ui",
+      "items": [
+        {
+          "name": "ButtonTest",
+          "path": "src/ui/ButtonTest.html"
+        },
+        {
+          "name": "ImageTest",
+          "path": "src/ui/ImageTest.html"
+        },
+        {
+          "name": "LayoutTest",
+          "path": "src/ui/LayoutTest.html"
+        },
+        {
+          "name": "RectTest",
+          "path": "src/ui/RectTest.html"
+        },
+        {
+          "name": "TextTest",
+          "path": "src/ui/TextTest.html"
+        },
+        {
+          "name": "UITest",
+          "path": "src/ui/UITest.html"
+        },
+        {
+          "name": "WorldSpaceUITest",
+          "path": "src/ui/WorldSpaceUITest.html"
+        }
+      ]
+    },
+    {
+      "name": "viewer",
+      "items": [
+        {
+          "name": "ViewerTest",
+          "path": "src/viewer/ViewerTest.html"
+        }
+      ]
+    }
+  ]
+}

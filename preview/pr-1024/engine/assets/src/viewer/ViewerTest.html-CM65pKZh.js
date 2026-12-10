@@ -1,0 +1,31 @@
+import"../../modulepreload-polyfill-B5Qt9EMX.js";import{W as S}from"../../WebGPU-DltfjtWp.js";import{A as T,ae as u,bQ as x,bR as V,r as m,t as _}from"../../FolderAsset-DLJv7b93.js";import{b as F,p as C}from"../../GLTFLoader-B3Eb6UFI.js";async function L(e){const t=A(e);if(t.endsWith(".glb")||t.endsWith(".gltf"))return{kind:"model",root:(await F(e)).root};const s=await fetch(e);if(!s.ok)throw new Error(`feng3d-viewer: 加载 "${e}" 失败（HTTP ${s.status} ${s.statusText}）`);const n=await s.text(),o=z(n,e);if(D(o))return{kind:"model",root:C(n,void 0,e).root};const r=T.deserialize(o);if(!R(r))throw new Error(`feng3d-viewer: "${e}" 不是有效的 feng3d 场景或 glTF 模型`);return{kind:"scene",root:r}}function z(e,t){try{return JSON.parse(e)}catch(s){throw new Error(`feng3d-viewer: "${t}" 不是合法 JSON（${s instanceof Error?s.message:String(s)}）`)}}function D(e){return typeof e.asset=="object"&&e.asset!==null&&typeof e.asset.version=="string"}function R(e){return typeof e=="object"&&e!==null&&e.__type__==="Object3D"}function A(e){try{const t=typeof document>"u"?"http://localhost/":document.baseURI;return new URL(e,t).pathname.toLowerCase()}catch{return e.toLowerCase()}}const O=5e-4,w=45;function G(e){const t={x:0,y:0,z:0},s=e.autoRotate?{__type__:"Object3D",name:"feng3d-viewer-rotator",rotation:t,children:[e.root]}:null,n=s??e.root,o={__type__:"Object3D",name:"feng3d-viewer-light",position:{x:0,y:0,z:0},components:[{__type__:"DirectionalLight",color:{__type__:"Color3",r:1,g:1,b:1},intensity:3}]},r={__type__:"Object3D",name:"feng3d-viewer-camera",components:[{__type__:"PerspectiveCamera",fov:w,aspect:e.aspect,near:.1,far:1e5}],children:[o]},i={__type__:"Color4",r:.12,g:.13,b:.16,a:1},c={__type__:"Color4",r:.55,g:.55,b:.58,a:1},a={__type__:"View",canvas:e.canvas,root:{__type__:"Object3D",name:"feng3d-viewer-stage",components:[{__type__:"Scene",background:i,ambientColor:c}],children:[r,n]}},h=u(a);k(a,r);let l=!1;const y=E=>{l||(s&&(m(t).y=t.y+E*O),e.render(h))},v=(e.onFrame??N)(y);return{view:a,viewLogic:h,camera:r,rotator:s,get disposed(){return l},dispose(){l||(l=!0,v(),u(a.root).dispose())}}}function k(e,t){const s=u(e.root).boundingBox.worldBounds,n=x(s),o=V(s),r=Math.max(o.x,o.y,o.z)/2,i=Number.isFinite(r)&&r>0?r:1,c=w*Math.PI/180/2,a=i/Math.tan(c)*1.4;m(t).position={x:n.x+a*.18,y:n.y+i*.25,z:n.z+a},u(t).lookAt(n)}function N(e){return _.onframe(e),()=>_.offframe(e)}const I=300,W=300;function p(e){return{src:U(e.getAttribute("src")),width:f(e.getAttribute("width"),I),height:f(e.getAttribute("height"),W),autoRotate:j(e.getAttribute("auto-rotate"))}}function U(e){if(e===null)return null;const t=e.trim();return t.length>0?t:null}function f(e,t){if(e===null)return t;const s=Number.parseFloat(e);return Number.isFinite(s)&&s>0?s:t}function j(e){if(e===null)return!1;const t=e.trim().toLowerCase();return!["false","0","off","no"].includes(t)}const g="feng3d-viewer",d={load:"feng3d-viewer-load",ready:"feng3d-viewer-ready",error:"feng3d-viewer-error"},B=`
+:host {
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    vertical-align: top;
+}
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.feng3d-viewer-status {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 12px;
+    color: #cfd3da;
+    background: rgba(18, 20, 24, 0.92);
+    font: 13px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    text-align: center;
+    white-space: pre-wrap;
+    overflow: auto;
+}
+.feng3d-viewer-status[hidden] {
+    display: none;
+}
+`;function $(){return globalThis.HTMLElement??class{}}const H=$();class M extends H{static get observedAttributes(){return["src","width","height","auto-rotate"]}_scene=null;_webgpu=null;_shadow=null;_canvas=null;_status=null;_loadVersion=0;get scene(){return this._scene}connectedCallback(){this._ensureShell(),this._load()}disconnectedCallback(){this._disposeScene()}attributeChangedCallback(t){if(this.isConnected){if(t==="width"||t==="height"){this._applySize();return}this._load()}}reload(){this._load()}dispose(){this._disposeScene()}_ensureShell(){if(!this._shadow){this._shadow=this.attachShadow({mode:"open"});const t=document.createElement("style");t.textContent=B,this._canvas=document.createElement("canvas"),this._status=document.createElement("div"),this._status.className="feng3d-viewer-status",this._shadow.append(t,this._canvas,this._status)}this._applySize()}_applySize(){if(!this.style)return;const t=p(this);this.style.width=`${t.width}px`,this.style.height=`${t.height}px`}async _load(){const t=this._canvas;if(!t)return;this._disposeScene();const s=this._loadVersion,n=p(this);if(!n.src){this._setStatus("缺少 src 属性：请指向场景 JSON 或 glTF / GLB 模型。"),this._emitError(new Error("feng3d-viewer: 缺少 src 属性"),s);return}this._applySize(),this._setStatus("加载中…"),this.dispatchEvent(new CustomEvent(d.load,{detail:{src:n.src},bubbles:!0,composed:!0}));try{const o=await L(n.src);if(s!==this._loadVersion)return;const r=await new S().init();if(s!==this._loadVersion){r.destroy();return}this._webgpu=r;const i=G({canvas:t,root:o.root,autoRotate:n.autoRotate,aspect:n.width/n.height,render:c=>r.submit(c.submit)});if(s!==this._loadVersion){i.dispose();return}this._scene=i,this._setStatus(null),this.dispatchEvent(new CustomEvent(d.ready,{detail:{scene:i,source:o},bubbles:!0,composed:!0}))}catch(o){if(s!==this._loadVersion)return;this._setStatus(o instanceof Error?o.message:String(o)),this._emitError(o,s),this._disposeScene()}}_disposeScene(){this._loadVersion++;const t=this._scene;this._scene=null,t?.dispose();const s=this._webgpu;this._webgpu=null,s?.destroy()}_setStatus(t){this._status&&(this._status.hidden=t===null,this._status.textContent=t??"")}_emitError(t,s){s===this._loadVersion&&(console.error("[feng3d-viewer]",t),this.dispatchEvent(new CustomEvent(d.error,{detail:{error:t},bubbles:!0,composed:!0})))}}function P(e){const t=typeof customElements>"u"?void 0:customElements;return!t||t.get(g)?!1:(t.define(g,M),!0)}P();const b=document.getElementById("viewer");b.addEventListener(d.ready,()=>{console.log("[ViewerTest] feng3d-viewer ready")});b.addEventListener(d.error,e=>{console.error("[ViewerTest] feng3d-viewer error",e.detail?.error)});

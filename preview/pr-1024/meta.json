@@ -1,0 +1,11 @@
+{
+    "pr": 1024,
+    "sha": "08e41d3f7e7a230b828d13bd57b2accb6f274307",
+    "title": "feat(fog-of-war): 新增战争迷雾核心与验收示例（#119）",
+    "builtAt": "2026-12-10T19:17:46Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1024/",
+    "apps": [
+        "engine"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
