@@ -1,0 +1,13 @@
+{
+    "pr": 1002,
+    "sha": "5f42a7b3401c6bd377d1f721ebbaeaef07fc476f",
+    "title": "fix(webgpu): 设备丢失后降级为暂停提交并修复栈溢出（#154）",
+    "builtAt": "2026-12-10T16:48:48Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1002/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
