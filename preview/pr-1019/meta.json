@@ -1,0 +1,13 @@
+{
+    "pr": 1019,
+    "sha": "74063a675a2497216b6bf5ea96778f153415fec1",
+    "title": "fix(docs): 修正包数量写死数字并加门禁（#593）",
+    "builtAt": "2026-12-10T18:29:05Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1019/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
