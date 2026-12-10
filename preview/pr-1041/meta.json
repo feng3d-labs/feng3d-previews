@@ -1,8 +1,8 @@
 {
     "pr": 1041,
-    "sha": "1478100620f4516b061ec457e626568784b88a32",
+    "sha": "ff106e77919ee711bd706e80ccf5a6cc449d25fe",
     "title": "docs(research): 体素与路径追踪渲染能力预研（issue #121）",
-    "builtAt": "2026-12-10T21:56:22Z",
+    "builtAt": "2026-12-10T22:02:48Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1041/",
     "apps": [
         "engine",
