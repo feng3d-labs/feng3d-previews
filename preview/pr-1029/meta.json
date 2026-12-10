@@ -1,0 +1,12 @@
+{
+    "pr": 1029,
+    "sha": "8c1c2248a5c888036f2a729e35391edee9f9320b",
+    "title": "fix(editor): 示例面板筛选后显示实际计数（#42）",
+    "builtAt": "2026-12-10T19:57:31Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1029/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
