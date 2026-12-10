@@ -1,8 +1,8 @@
 {
     "pr": 1011,
-    "sha": "525ff537d25c4335c90ff2566e4554c589525b0e",
+    "sha": "5dbf9d1da17d20418a7aebf6a7da1846ead24a2c",
     "title": "feat(skeleton): 添加骨骼挂点挂载与每帧同步（issue #6 阶段 1）",
-    "builtAt": "2026-12-10T16:51:19Z",
+    "builtAt": "2026-12-10T16:52:46Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1011/",
     "apps": [
         "engine",

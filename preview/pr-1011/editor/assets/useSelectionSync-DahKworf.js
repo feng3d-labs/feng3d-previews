@@ -1,1 +1,0 @@
-import{g as o}from"./FolderAsset-KucPJ2yM.js";import{u as s,o as r,b as c}from"./index-ebeyM4mS.js";function a(t){const n=s(),e=()=>{t([...n.selectedObjects])};o.on("editor.selectedObjectsChanged",e),r(e),c(()=>{o.off("editor.selectedObjectsChanged",e)})}export{a as u};
