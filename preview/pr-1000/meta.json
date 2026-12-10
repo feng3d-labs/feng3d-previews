@@ -1,0 +1,13 @@
+{
+    "pr": 1000,
+    "sha": "b8fd4d0502f7bb6ebfee87a0cf00db3987d99f36",
+    "title": "feat(navigation): 导航网格生成与 A* 寻路（阶段 1）",
+    "builtAt": "2026-12-10T16:03:25Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1000/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
