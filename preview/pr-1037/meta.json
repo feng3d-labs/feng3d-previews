@@ -1,8 +1,8 @@
 {
     "pr": 1037,
-    "sha": "7e6cff8f3adde842994a5867384fe3e0c5d4af4f",
+    "sha": "c7bceb0df687b98895224882888a93d05241f1f4",
     "title": "feat(addons): 添加拖尾渲染器 TrailRenderer（issue #7 阶段 1）",
-    "builtAt": "2026-12-10T20:58:35Z",
+    "builtAt": "2026-12-10T21:06:30Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1037/",
     "apps": [
         "engine",
