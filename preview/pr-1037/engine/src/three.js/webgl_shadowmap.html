@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>webgl_shadowmap - feng3d</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; }
+        body { background-color: #000; }
+        #info { position: absolute; top: 0; width: 100%; padding: 5px; color: #fff; font: 13px monospace; text-align: center; }
+        #info a { color: #ffcc00; text-decoration: none; }
+    </style>
+  <script type="module" crossorigin src="../../assets/src/three.js/webgl_shadowmap.html-BoBs0t1o.js"></script>
+  <link rel="modulepreload" crossorigin href="../../assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="../../assets/FolderAsset-DWLZ9Cb2.js">
+  <link rel="modulepreload" crossorigin href="../../assets/WebGPU-BTyWw1Av.js">
+  <link rel="modulepreload" crossorigin href="../../assets/TrailRenderer-DsYcDc4o.js">
+  <link rel="modulepreload" crossorigin href="../../assets/curve-5oIDIwVa.js">
+  <link rel="modulepreload" crossorigin href="../../assets/shape2-DgukUrmP.js">
+  <link rel="modulepreload" crossorigin href="../../assets/Font-GNWgmb2B.js">
+  <link rel="modulepreload" crossorigin href="../../assets/GLTFLoader-BA60toaE.js">
+</head>
+<body>
+    <!--
+        说明文字逐行对齐原示例 three.js examples/webgl_shadowmap.html 的 #info：
+
+            <a ...>three.js</a> - shadowmap - models by <a ...>mirada</a> from <a ...>rome</a><br>
+            t: toggle HUD
+
+        注意**只有两行**——该示例早年那行「move camera with WASD / RF + mouse」已经不在原示例里了
+        （它现在用 OrbitControls 而非 FirstPersonControls，操作提示不再适用），这里同步删掉。
+    -->
+    <div id="info">
+        <a href="https://threejs.org" target="_blank" rel="noopener">three.js</a> - shadowmap - models by
+        <a href="https://mirada.com/" target="_blank" rel="noopener">mirada</a> from
+        <a href="https://rome.mrdoob.com" target="_blank" rel="noopener">rome</a><br />
+        t: toggle HUD
+    </div>
+    <canvas id="webgpu" style="width: 100%; height: 100%;"></canvas>
+</body>
+</html>
