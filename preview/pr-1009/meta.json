@@ -1,0 +1,12 @@
+{
+    "pr": 1009,
+    "sha": "dc0401c22f6c439685a28f7cb9a5e19b86176dc9",
+    "title": "test(render): 补齐 Floating Origin 评估与无 GPU 验收（#99）",
+    "builtAt": "2026-12-10T16:40:24Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1009/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
