@@ -1,8 +1,8 @@
 {
     "pr": 1009,
-    "sha": "dc0401c22f6c439685a28f7cb9a5e19b86176dc9",
+    "sha": "20944f357ee00aee718e341387aa5f71b77f5ca4",
     "title": "test(render): 补齐 Floating Origin 评估与无 GPU 验收（#99）",
-    "builtAt": "2026-12-10T16:40:24Z",
+    "builtAt": "2026-12-10T18:06:12Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1009/",
     "apps": [
         "engine",
