@@ -1,0 +1,572 @@
+{
+	"__type__": "Object3D",
+	"name": "Untitled",
+	"position": {
+		"__type__": "Vector3",
+		"x": 0,
+		"y": 0,
+		"z": 0
+	},
+	"rotation": {
+		"__type__": "Vector3",
+		"x": 0,
+		"y": 0,
+		"z": 0
+	},
+	"components": [
+		{
+			"__type__": "Scene",
+			"background": {
+				"__type__": "Color4",
+				"r": 0.408,
+				"g": 0.38,
+				"b": 0.357,
+				"a": 1
+			},
+			"ambientColor": {
+				"__type__": "Color4",
+				"r": 0.4,
+				"g": 0.4,
+				"b": 0.4,
+				"a": 1
+			}
+		}
+	],
+	"children": [
+		{
+			"__type__": "Object3D",
+			"name": "Main Camera",
+			"position": {
+				"__type__": "Vector3",
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"rotation": {
+				"__type__": "Vector3",
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"components": [
+				{
+					"__type__": "PerspectiveCamera",
+					"fov": 60,
+					"aspect": 1,
+					"near": 0.3,
+					"far": 5000
+				},
+				{
+					"__type__": "FPSController"
+				}
+			]
+		},
+		{
+			"__type__": "Object3D",
+			"name": "DirectionalLight",
+			"position": {
+				"__type__": "Vector3",
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"rotation": {
+				"__type__": "Vector3",
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"components": [
+				{
+					"__type__": "DirectionalLight",
+					"lightType": 1,
+					"color": {
+						"__type__": "Color3",
+						"r": 1,
+						"g": 1,
+						"b": 1
+					},
+					"intensity": 1,
+					"shadowType": 1,
+					"shadowBias": 0.003,
+					"shadowRadius": 0,
+					"debugShadowMap": false
+				}
+			]
+		},
+		{
+			"__type__": "Object3D",
+			"name": "RotationToolModel",
+			"position": {
+				"__type__": "Vector3",
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"rotation": {
+				"__type__": "Vector3",
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"children": [
+				{
+					"__type__": "Object3D",
+					"name": "arrowsX",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "ConeGeometry",
+								"bottomRadius": 7,
+								"height": 21
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "arrowsNX",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "ConeGeometry",
+								"bottomRadius": 7,
+								"height": 21
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "arrowsY",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "ConeGeometry",
+								"bottomRadius": 7,
+								"height": 21
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "arrowsNY",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "ConeGeometry",
+								"bottomRadius": 7,
+								"height": 21
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "arrowsZ",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "ConeGeometry",
+								"bottomRadius": 7,
+								"height": 21
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "arrowsNZ",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "ConeGeometry",
+								"bottomRadius": 7,
+								"height": 21
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "planeX",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "PlaneGeometry",
+								"width": 14,
+								"height": 14
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "planeNX",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "PlaneGeometry",
+								"width": 14,
+								"height": 14
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "planeY",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "PlaneGeometry",
+								"width": 14,
+								"height": 14
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "planeNY",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "PlaneGeometry",
+								"width": 14,
+								"height": 14
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "planeZ",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "PlaneGeometry",
+								"width": 14,
+								"height": 14
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				},
+				{
+					"__type__": "Object3D",
+					"name": "planeNZ",
+					"position": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"rotation": {
+						"__type__": "Vector3",
+						"x": 0,
+						"y": 0,
+						"z": 0
+					},
+					"components": [
+						{
+							"__type__": "MeshRenderer",
+							"geometry": {
+								"__type__": "PlaneGeometry",
+								"width": 14,
+								"height": 14
+							},
+							"material": {
+								"__type__": "StandardMaterial",
+								"uniforms": {
+									"u_diffuse": {
+										"__type__": "Color4",
+										"r": 0.6,
+										"g": 0.6,
+										"b": 0.6,
+										"a": 1
+									}
+								}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,11 @@
+{
+    "pr": 1036,
+    "sha": "3fedb26e7419a101ac9978574e90d2ac53633c8a",
+    "title": "feat(addons): 基于曲线的网格形变（Curve Deform，阶段 1）",
+    "builtAt": "2026-12-10T20:56:08Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1036/",
+    "apps": [
+        "engine"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
