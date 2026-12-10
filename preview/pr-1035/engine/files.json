@@ -102,6 +102,10 @@
         {
           "name": "SkyBoxTest",
           "path": "src/base/SkyBoxTest.html"
+        },
+        {
+          "name": "TaskSchedulerTest",
+          "path": "src/base/TaskSchedulerTest.html"
         }
       ]
     },
@@ -117,6 +121,10 @@
     {
       "name": "gameplay",
       "items": [
+        {
+          "name": "BehaviorTreeTest",
+          "path": "src/gameplay/BehaviorTreeTest.html"
+        },
         {
           "name": "FogOfWarTest",
           "path": "src/gameplay/FogOfWarTest.html"
@@ -947,6 +955,15 @@
         {
           "name": "webgl_watch",
           "path": "src/three.js/webgl_watch.html"
+        }
+      ]
+    },
+    {
+      "name": "trail",
+      "items": [
+        {
+          "name": "TrailRendererTest",
+          "path": "src/trail/TrailRendererTest.html"
         }
       ]
     },
