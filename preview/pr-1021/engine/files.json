@@ -150,6 +150,10 @@
         {
           "name": "TextureMaterialTest",
           "path": "src/material/TextureMaterialTest.html"
+        },
+        {
+          "name": "ToonMaterialTest",
+          "path": "src/material/ToonMaterialTest.html"
         }
       ]
     },

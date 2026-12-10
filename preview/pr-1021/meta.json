@@ -1,8 +1,8 @@
 {
     "pr": 1021,
-    "sha": "3272e500f882ae557317a14bdb29b941ca79edcd",
+    "sha": "acd825e50fea3f2998faa4102dc49863d227b400",
     "title": "feat(ci): 新增重复实现与孤儿副本门禁（issue #596）",
-    "builtAt": "2026-12-10T19:01:15Z",
+    "builtAt": "2026-12-10T19:11:21Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1021/",
     "apps": [
         "engine",
