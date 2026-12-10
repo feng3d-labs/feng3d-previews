@@ -1,8 +1,8 @@
 {
     "pr": 1035,
-    "sha": "1e2d73563ec6dd5bc842a75bb5c24859b17b0984",
+    "sha": "b67c33680dfcf09bb5fc912257f3155e28e5f26f",
     "title": "feat(addons): 新增程序化树生成器与验收示例（#130）",
-    "builtAt": "2026-12-10T20:54:54Z",
+    "builtAt": "2026-12-10T21:03:09Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1035/",
     "apps": [
         "engine"
