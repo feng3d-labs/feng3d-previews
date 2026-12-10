@@ -1,0 +1,12 @@
+{
+    "pr": 1014,
+    "sha": "05f69e0597579b1334b297ffec8dc2dad313d23a",
+    "title": "feat(toon): 添加卡通材质与反向外壳描边（issue #2 阶段 1）",
+    "builtAt": "2026-12-10T18:03:28Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1014/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
