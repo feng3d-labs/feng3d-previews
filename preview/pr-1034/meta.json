@@ -1,0 +1,12 @@
+{
+    "pr": 1034,
+    "sha": "6f74eddb266f0afab48bd5204b86a9285f2b83b6",
+    "title": "feat(utils): 添加分帧多任务调度器并接入 View 每帧更新",
+    "builtAt": "2026-12-10T20:49:41Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1034/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
