@@ -1,8 +1,8 @@
 {
     "pr": 1038,
-    "sha": "a5bba7305dec0d15c03386fa730d35a28f8f8094",
+    "sha": "919adee2afa5f04afb41df131c8ee2194410b250",
     "title": "feat(ai): 添加行为树运行时核心与示例（issue #49 阶段 1）",
-    "builtAt": "2026-12-10T21:01:34Z",
+    "builtAt": "2026-12-10T21:10:49Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1038/",
     "apps": [
         "engine",
