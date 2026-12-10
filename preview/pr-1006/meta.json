@@ -1,8 +1,8 @@
 {
     "pr": 1006,
-    "sha": "5b0eb272bee6daa2818b2b236776f08b9064174a",
+    "sha": "0699fc093454d77685cedf0fb45965fe47833108",
     "title": "feat(render): 添加渲染批处理阶段一（#128）",
-    "builtAt": "2026-12-10T16:31:20Z",
+    "builtAt": "2026-12-10T16:42:33Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1006/",
     "apps": [
         "engine",
