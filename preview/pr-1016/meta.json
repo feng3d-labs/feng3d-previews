@@ -1,8 +1,8 @@
 {
     "pr": 1016,
-    "sha": "b0527280f277a7ce4e1573d439ec9fa27ad3cfb8",
+    "sha": "bcd73496dd7f88e3456400d275681738d3e098aa",
     "title": "feat(examples): 编辑器新增示例浏览面板（#42 阶段 1）",
-    "builtAt": "2026-12-10T17:56:13Z",
+    "builtAt": "2026-12-10T18:24:52Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1016/",
     "apps": [
         "engine",
