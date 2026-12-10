@@ -1,0 +1,12 @@
+{
+    "pr": 1042,
+    "sha": "7c93a6135d9d7e0aa0cc419bdf3cab2718aa87fb",
+    "title": "feat(pick): 添加 GPU 顶点处理对象的拾取（issue #59 阶段 1）",
+    "builtAt": "2026-12-10T22:06:03Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1042/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
