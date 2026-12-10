@@ -1,1 +1,0 @@
-import{G as e}from"./WebGPU-BjyBB4Qu.js";function G(o,L){const t=new e;return t.toGLSL=()=>`dot(${o.toGLSL()}, ${L.toGLSL()})`,t.toWGSL=()=>`dot(${o.toWGSL()}, ${L.toWGSL()})`,t.dependencies=[o,L],t}export{G as d};
