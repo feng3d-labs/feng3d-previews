@@ -1,0 +1,1 @@
+import{q as o,p as c,t as s}from"./WebGPU-BjyBB4Qu.js";function u(){const t={toGLSL:()=>"continue;",toWGSL:()=>"continue;"},e=o(),n=c(),r=s();e?e.addStatement(t):n?n.addStatement(t):r&&r.statements.push(t)}export{u as c};

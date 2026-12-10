@@ -1,0 +1,13 @@
+{
+    "pr": 1003,
+    "sha": "e27f909550b15930f8d94f2ea65bd01dd43e407b",
+    "title": "feat(addons): 补齐 glTF PBR 材质与纹理采样",
+    "builtAt": "2026-12-10T16:49:00Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1003/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
