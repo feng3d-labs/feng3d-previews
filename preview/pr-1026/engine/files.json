@@ -107,6 +107,15 @@
       ]
     },
     {
+      "name": "gameplay",
+      "items": [
+        {
+          "name": "FogOfWarTest",
+          "path": "src/gameplay/FogOfWarTest.html"
+        }
+      ]
+    },
+    {
       "name": "geometry",
       "items": [
         {
