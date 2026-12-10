@@ -1,8 +1,8 @@
 {
     "pr": 1004,
-    "sha": "d618c4a32e271084844725ac2d897cf2fcd0dd0e",
+    "sha": "cf8d1fee43f165327e0e3df7b534062d7001a876",
     "title": "ci(preview): 新增 PR 预览站发布与清理",
-    "builtAt": "2026-12-10T15:33:19Z",
+    "builtAt": "2026-12-10T15:40:56Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1004/",
     "apps": [
         "engine",
