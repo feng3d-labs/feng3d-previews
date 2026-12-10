@@ -1,0 +1,12 @@
+{
+    "pr": 1027,
+    "sha": "27b1210dd4b059a3895f888709bd16443a4119d8",
+    "title": "feat(addons): 完善 glTF 骨骼蒙皮与动画导入",
+    "builtAt": "2026-12-10T19:32:15Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1027/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
