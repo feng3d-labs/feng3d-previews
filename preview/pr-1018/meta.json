@@ -1,0 +1,12 @@
+{
+    "pr": 1018,
+    "sha": "08c1fb789f4942b3be7311c6e39166ae0f635e97",
+    "title": "fix(math): 实现 classifySegment「相交于点」分支（#589）",
+    "builtAt": "2026-12-10T18:02:37Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1018/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
