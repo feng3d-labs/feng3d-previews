@@ -1,0 +1,13 @@
+{
+    "pr": 999,
+    "sha": "056e9564c656ab51440764e97ec4e918163adea7",
+    "title": "fix(core): 消除 TransformLayout 帧回调泄漏并收回覆盖率容差",
+    "builtAt": "2026-12-10T16:42:30Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-999/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
