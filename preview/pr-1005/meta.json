@@ -2,7 +2,7 @@
     "pr": 1005,
     "sha": "e8005821e04722d3617dbaff2704926475236d29",
     "title": "fix(preview): 回填时组装脚本改取 master 版本",
-    "builtAt": "2026-12-10T16:07:05Z",
+    "builtAt": "2026-12-10T16:08:11Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1005/",
     "apps": [
         "engine",

@@ -1,1 +1,0 @@
-import{q as s,p as a,t as c}from"./WebGPU-Dy-kHFx5.js";function d(){const t={toGLSL:()=>"discard;",toWGSL:()=>"discard;"},e=s(),n=a(),r=c();e?e.addStatement(t):n?n.addStatement(t):r&&r.statements.push(t)}export{d};
