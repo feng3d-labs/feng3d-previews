@@ -1,0 +1,13 @@
+{
+    "pr": 1032,
+    "sha": "a6475960185e04ebbe27c4b44408303facf33a2b",
+    "title": "fix(ci): 改为验收后清理 PR 预览",
+    "builtAt": "2026-12-10T20:13:46Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1032/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
