@@ -1,0 +1,12 @@
+{
+    "pr": 1026,
+    "sha": "61c43fd5def3f9a6c4b88c94d101afad0076a70d",
+    "title": "refactor(math): 收口 math 全树去 class 化（issue #603 批 E）",
+    "builtAt": "2026-12-10T19:35:27Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1026/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
