@@ -1,0 +1,12 @@
+{
+    "pr": 1010,
+    "sha": "c1fa91e36175b65149e4675cf4a56425b362ac22",
+    "title": "refactor(math): 合并 Bezier 双实现为单一纯函数层（#603 批 C）",
+    "builtAt": "2026-12-10T16:43:18Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1010/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
