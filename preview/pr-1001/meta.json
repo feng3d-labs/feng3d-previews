@@ -1,0 +1,13 @@
+{
+    "pr": 1001,
+    "sha": "69290517275cbd843b3e91ead0d416dad3c776ad",
+    "title": "test(e2e): 阈值门禁覆盖 webgpu 并加 golden 防无声更新",
+    "builtAt": "2026-12-10T16:48:45Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1001/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
