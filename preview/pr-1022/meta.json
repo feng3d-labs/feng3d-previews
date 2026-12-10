@@ -1,0 +1,13 @@
+{
+    "pr": 1022,
+    "sha": "4dd7a5707ba6e56455b360f00816e61da366e7b4",
+    "title": "ci(coverage): 新增按包覆盖率地板门禁（#594）",
+    "builtAt": "2026-12-10T19:20:00Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1022/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
