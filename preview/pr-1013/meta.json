@@ -1,8 +1,8 @@
 {
     "pr": 1013,
-    "sha": "bad5179b1622919a454a2bd43e5477ba3b0f7c11",
+    "sha": "974af38749fed7fdc1e8aa9cd5230231e553978c",
     "title": "refactor(math): shape 核心去 class 化（issue #603 批 D）",
-    "builtAt": "2026-12-10T17:55:59Z",
+    "builtAt": "2026-12-10T18:04:03Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1013/",
     "apps": [
         "engine",
