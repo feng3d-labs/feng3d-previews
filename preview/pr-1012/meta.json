@@ -1,8 +1,8 @@
 {
     "pr": 1012,
-    "sha": "9d88b9a078f295cb9aaca9f6e370a283504e3c8d",
+    "sha": "752d93eab7247e3cea537aaba9837e76f781f5bd",
     "title": "feat(addons): 添加 ASCII FBX 基础导入",
-    "builtAt": "2026-12-10T17:10:16Z",
+    "builtAt": "2026-12-10T17:35:07Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1012/",
     "apps": [
         "engine"
