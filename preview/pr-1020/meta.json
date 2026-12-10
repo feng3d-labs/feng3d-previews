@@ -1,0 +1,13 @@
+{
+    "pr": 1020,
+    "sha": "24d7057e92407e6eb2540d784687a3776b90ebdf",
+    "title": "feat(gates): 扫清过时文档断言并加防腐化门禁（issue #604）",
+    "builtAt": "2026-12-10T18:43:49Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1020/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
