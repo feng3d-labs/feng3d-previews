@@ -1,0 +1,12 @@
+{
+    "pr": 1039,
+    "sha": "a194f4cbbbfd6befc1ece3a7f8770774c9860656",
+    "title": "feat(water): 添加水面材质与示例（issue #47 阶段 1）",
+    "builtAt": "2026-12-10T21:04:02Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1039/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
