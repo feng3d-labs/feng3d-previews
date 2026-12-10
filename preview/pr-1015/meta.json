@@ -1,0 +1,13 @@
+{
+    "pr": 1015,
+    "sha": "a1277570541f3b44dd7ab6d309e641b1ca370653",
+    "title": "feat(webgpu): 完善 GPU 资源池随帧回收（issue #98 阶段 1）",
+    "builtAt": "2026-12-10T17:35:24Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1015/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}

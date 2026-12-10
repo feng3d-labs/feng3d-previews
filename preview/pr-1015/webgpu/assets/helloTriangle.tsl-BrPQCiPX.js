@@ -1,0 +1,1 @@
+import{v as n,a as i,f as s,r as l,b as c,g,c as u,u as f,d as m}from"./WebGPU-DEkyAQOu.js";let e=null;function S(){return e===null&&(e=v()),e}function v(){const o=n(f("color",0,0)),t=i("main",()=>{const a=c(m("position",0));g.assign(n(u(a,0),1))}),r=s("main",()=>{l(o)});return{vertex:t.toWGSL(),fragment:r.toWGSL(t)}}export{S as g};
