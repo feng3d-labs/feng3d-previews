@@ -1,0 +1,13 @@
+{
+    "pr": 1017,
+    "sha": "488eb9abc2bb8013f1136318f56aa16f0943a469",
+    "title": "fix(webgpu): 清零示例类型检查错误",
+    "builtAt": "2026-12-10T17:57:41Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1017/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
