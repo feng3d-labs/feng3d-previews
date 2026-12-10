@@ -2,7 +2,7 @@
     "pr": 1000,
     "sha": "4f75afec02d2b653bfdb7f77613a6e610e77685e",
     "title": "feat(navigation): 导航网格生成与 A* 寻路（阶段 1）",
-    "builtAt": "2026-12-10T16:06:00Z",
+    "builtAt": "2026-12-10T16:48:19Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1000/",
     "apps": [
         "engine",
