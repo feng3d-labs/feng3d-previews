@@ -1,0 +1,13 @@
+{
+    "pr": 1044,
+    "sha": "e4e9e166b60063b325b552780db309fa38fb7313",
+    "title": "feat(pool): GPU 资源池阶段 2——真实基准、默认建议与文档（#98）",
+    "builtAt": "2026-12-11T01:36:36Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1044/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
