@@ -1,0 +1,13 @@
+{
+    "pr": 1051,
+    "sha": "e5bad552f5dfb8302fc0f4e3880cf88bf1b7c426",
+    "title": "fix(examples): 修复示例包类型检查",
+    "builtAt": "2026-12-11T02:25:07Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1051/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
