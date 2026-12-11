@@ -1,8 +1,8 @@
 {
     "pr": 1048,
-    "sha": "ac516189aa8fd5e7b2367964e92bb48076918691",
+    "sha": "2ad3a902720ec0bab982c2e8345571f356044924",
     "title": "feat(animation): 动画混合基础（多 clip 加权 / 遮罩，issue #96 阶段 4）",
-    "builtAt": "2026-12-11T02:18:28Z",
+    "builtAt": "2026-12-11T02:26:52Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1048/",
     "apps": [
         "engine",

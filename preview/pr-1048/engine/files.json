@@ -354,6 +354,10 @@
         {
           "name": "DashedLine",
           "path": "src/renderer/DashedLine.html"
+        },
+        {
+          "name": "RenderBatchTest",
+          "path": "src/renderer/RenderBatchTest.html"
         }
       ]
     },
