@@ -5,6 +5,10 @@
       "name": "advanced",
       "items": [
         {
+          "name": "FloatingOriginTest",
+          "path": "src/advanced/FloatingOriginTest.html"
+        },
+        {
           "name": "TerrainMergeTest",
           "path": "src/advanced/TerrainMergeTest.html"
         },
@@ -82,6 +86,10 @@
         {
           "name": "MousePickTest",
           "path": "src/base/MousePickTest.html"
+        },
+        {
+          "name": "PoolBenchmark",
+          "path": "src/base/PoolBenchmark.html"
         },
         {
           "name": "PoolVerify",
