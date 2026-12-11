@@ -1,0 +1,13 @@
+{
+    "pr": 1047,
+    "sha": "1f011e417d5b3dfc0548f87203a7d0ac89aa1888",
+    "title": "feat(vscode): 添加 3D 模型预览扩展（#33）",
+    "builtAt": "2026-12-11T01:47:41Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1047/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
