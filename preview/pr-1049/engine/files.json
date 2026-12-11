@@ -354,6 +354,10 @@
         {
           "name": "RenderBatchStage3Test",
           "path": "src/renderer/RenderBatchStage3Test.html"
+        },
+        {
+          "name": "RenderBatchTest",
+          "path": "src/renderer/RenderBatchTest.html"
         }
       ]
     },
