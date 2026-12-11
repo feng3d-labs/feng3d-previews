@@ -1,0 +1,12 @@
+{
+    "pr": 1046,
+    "sha": "39c2de097627dab7a6f802f33acefb63217be2b9",
+    "title": "feat(floating-origin): 阶段 2——大坐标示例页 + 真机像素验收 + 1e9 评估（#99）",
+    "builtAt": "2026-12-11T01:40:58Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1046/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
