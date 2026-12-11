@@ -1,0 +1,12 @@
+{
+    "pr": 1045,
+    "sha": "77b56ce5683a12b66dfa5cf1f860e19f91bd01e7",
+    "title": "feat(render): 接入 ForwardRenderer 实例合批（#128 阶段 2）",
+    "builtAt": "2026-12-11T01:38:53Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1045/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
