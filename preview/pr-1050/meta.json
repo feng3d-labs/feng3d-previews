@@ -1,0 +1,13 @@
+{
+    "pr": 1050,
+    "sha": "586af9ae51a9b2749685b67ef60ff1e786cfaa28",
+    "title": "feat(pool): GPU 资源池阶段 3——字节预算容量与估算精度（#98）",
+    "builtAt": "2026-12-11T02:17:14Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1050/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}

@@ -1,0 +1,1 @@
+import{c as n,k as o,v as e,f as i,l as s,r as g}from"./WebGPU-fsXmYLgq.js";let r=null;function l(){if(r===null){const a=n(o("fragUV")),t=e(o("fragPosition"));r=i("main",()=>{s("_fragUV",a),g(t)}).toWGSL()}return r}export{l as g};
