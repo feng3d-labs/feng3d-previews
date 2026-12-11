@@ -1,8 +1,8 @@
 {
     "pr": 1049,
-    "sha": "0a45a45af05b346dfc52503944dab6ed1ae8db8b",
+    "sha": "ddb49ec54c08c15b17401ebf0991e91d1408fbfa",
     "title": "feat(render): 扩展渲染合批材质容差与策略（#128 阶段 3）",
-    "builtAt": "2026-12-11T02:29:05Z",
+    "builtAt": "2026-12-11T02:38:43Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1049/",
     "apps": [
         "engine",

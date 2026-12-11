@@ -26,6 +26,10 @@
       "name": "animator",
       "items": [
         {
+          "name": "AnimationBlendingTest",
+          "path": "src/animator/AnimationBlendingTest.html"
+        },
+        {
           "name": "GltfSkinningAnimationTest",
           "path": "src/animator/GltfSkinningAnimationTest.html"
         },
