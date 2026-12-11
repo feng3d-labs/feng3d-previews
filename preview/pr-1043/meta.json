@@ -1,8 +1,8 @@
 {
     "pr": 1043,
-    "sha": "1297466b4379d21a3f848537a659396dabed2edd",
+    "sha": "29f7c82fb0d8cfc64da8309aed280c4a95d5fc99",
     "title": "feat(addons): 完善 glTF 骨骼动画插值",
-    "builtAt": "2026-12-11T01:39:46Z",
+    "builtAt": "2026-12-11T01:44:21Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1043/",
     "apps": [
         "engine",
