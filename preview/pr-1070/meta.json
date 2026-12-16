@@ -2,7 +2,7 @@
     "pr": 1070,
     "sha": "161d95b286589f7026556d52bb583ce23d0f14d4",
     "title": "ci(preview): PR 预览按需触发并只构建目标示例（#1069）",
-    "builtAt": "2026-12-16T13:22:41Z",
+    "builtAt": "2026-12-16T13:29:36Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1070/",
     "apps": [
         "webgpu"
