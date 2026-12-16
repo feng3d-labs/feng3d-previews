@@ -1,0 +1,13 @@
+{
+    "pr": 1068,
+    "sha": "5a204fecdfb35b5912ffd14e0e2ad75bb8cde222",
+    "title": "feat(webgpu): 虚拟几何能力适配 spike（动态 storage/indirect draw/indirect compute）Refs #1054",
+    "builtAt": "2026-12-16T12:03:43Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1068/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
