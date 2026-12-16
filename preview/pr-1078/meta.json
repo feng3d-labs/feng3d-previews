@@ -1,0 +1,17 @@
+{
+    "pr": 1078,
+    "sha": "1af8bd209ccdc7d0aa4fcea24fae4d1f7184828a",
+    "title": "fix(examples): 修复虚拟几何预览资产 404（#1076）",
+    "builtAt": "2026-12-16T17:17:14Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1078/",
+    "apps": [
+        "engine"
+    ],
+    "targets": [
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshMetricsDemo.html"
+        }
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "name": "renderer",
+      "items": [
+        {
+          "name": "VirtualMeshMetricsDemo",
+          "path": "src/renderer/VirtualMeshMetricsDemo.html"
+        }
+      ]
+    }
+  ]
+}
