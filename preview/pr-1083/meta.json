@@ -1,0 +1,17 @@
+{
+    "pr": 1083,
+    "sha": "7c3f664f1b4038ba647d7367b62d49cd22a847de",
+    "title": "feat(virtual-mesh): M2 #1059 Phase A 流式加载与页缓存最小闭环",
+    "builtAt": "2026-12-16T21:16:03Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1083/",
+    "apps": [
+        "engine"
+    ],
+    "targets": [
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshStreamingDemo.html"
+        }
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}

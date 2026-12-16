@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "name": "renderer",
+      "items": [
+        {
+          "name": "VirtualMeshStreamingDemo",
+          "path": "src/renderer/VirtualMeshStreamingDemo.html"
+        }
+      ]
+    }
+  ]
+}
