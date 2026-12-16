@@ -1,0 +1,17 @@
+{
+    "pr": 1074,
+    "sha": "16ca4f600e5672d1d3b63819f62d669cddb3f985",
+    "title": "feat(virtual-mesh): 示例页与量化指标（Refs #1056）",
+    "builtAt": "2026-12-16T16:22:42Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1074/",
+    "apps": [
+        "engine"
+    ],
+    "targets": [
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshMetricsDemo.html"
+        }
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
