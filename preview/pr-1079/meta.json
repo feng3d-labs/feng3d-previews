@@ -1,0 +1,17 @@
+{
+    "pr": 1079,
+    "sha": "9954e3fa46370e309a7ba5f3ffad504278016e08",
+    "title": "feat(virtual-mesh): 同资产同相机 1:1 对比（#1075）",
+    "builtAt": "2026-12-16T18:03:54Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1079/",
+    "apps": [
+        "engine"
+    ],
+    "targets": [
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshMetricsDemo.html"
+        }
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
