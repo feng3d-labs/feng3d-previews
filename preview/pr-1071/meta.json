@@ -1,0 +1,13 @@
+{
+    "pr": 1071,
+    "sha": "f67ee01840265a89c36c2817b3bf110cf40d7e6d",
+    "title": "【M1 #1057】许可与合规基础：Apache-2.0 声明、THIRD_PARTY_NOTICES 与命名规避",
+    "builtAt": "2026-12-16T13:10:27Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1071/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
