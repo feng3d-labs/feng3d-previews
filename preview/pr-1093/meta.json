@@ -1,8 +1,8 @@
 {
     "pr": 1093,
-    "sha": "a52168c079096bee49dfe803748a0be358493fe3",
+    "sha": "2057f793eb4ba904cf76d5bfda0dbcf45b8795eb",
     "title": "feat(virtual-mesh): #1061 Phase B — PBR 完整整合、阴影/后处理/天空盒最小统一、逐三角形剔除与 10M+ 画质验收",
-    "builtAt": "2026-12-17T06:52:13Z",
+    "builtAt": "2026-12-17T06:55:34Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1093/",
     "apps": [
         "engine"
