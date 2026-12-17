@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "name": "renderer",
+      "items": [
+        {
+          "name": "VirtualMeshDemo",
+          "path": "src/renderer/VirtualMeshDemo.html"
+        },
+        {
+          "name": "VirtualMeshWorldDemo",
+          "path": "src/renderer/VirtualMeshWorldDemo.html"
+        }
+      ]
+    }
+  ]
+}
