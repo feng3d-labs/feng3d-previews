@@ -1,8 +1,8 @@
 {
     "pr": 1104,
-    "sha": "12181931e92c0009abe00c310c1f46e0e2f47775",
+    "sha": "e2453b171220b72f2e1288928f4729e5a5b5ebcf",
     "title": "feat(virtual-mesh): 核心冲刺 C GTAO 2-Mip+LDS、BC 直传/mip 与真实素材 AVIF 默认策略",
-    "builtAt": "2026-12-17T21:39:38Z",
+    "builtAt": "2026-12-17T21:45:08Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1104/",
     "apps": [
         "engine"
