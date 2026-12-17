@@ -1,0 +1,13 @@
+{
+    "pr": 1096,
+    "sha": "a0fa7b303ea5157d92ccc7d76831c9d69b1452de",
+    "title": "[M2][#1062 Phase C] 编辑器集成：主视口深度/阴影统一、共享资产缓存、资源浏览器缩略图/assetId、异步 GPU 统计与设备统一",
+    "builtAt": "2026-12-17T08:49:15Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1096/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "targets": [],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
