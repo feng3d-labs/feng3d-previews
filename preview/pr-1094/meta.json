@@ -1,0 +1,17 @@
+{
+    "pr": 1094,
+    "sha": "a3d572e3c8a6cc756cd7798d2c3fc3343e0660b1",
+    "title": "fix(examples): 修复流式世界包画质参数丢失",
+    "builtAt": "2026-12-17T07:29:57Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1094/",
+    "apps": [
+        "engine"
+    ],
+    "targets": [
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshWorldDemo.html"
+        }
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
