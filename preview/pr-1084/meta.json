@@ -1,8 +1,8 @@
 {
     "pr": 1084,
-    "sha": "f9488b661b5110521d2ea6b5dd98116d490efdd1",
+    "sha": "07e9b08359332f5937b3aabab90233464d9c61aa",
     "title": "feat(virtual-mesh): M2 #1061 Phase A 画质进阶最小闭环",
-    "builtAt": "2026-12-16T23:34:11Z",
+    "builtAt": "2026-12-17T00:00:34Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1084/",
     "apps": [
         "engine"
