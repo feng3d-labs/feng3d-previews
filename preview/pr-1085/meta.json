@@ -1,8 +1,8 @@
 {
     "pr": 1085,
-    "sha": "50325ac491f627ed02582fc81b9486c88cdb9171",
+    "sha": "94ead1e0a1671d0483c7646d681d886225dcb2c9",
     "title": "feat(virtual-mesh): 编辑器集成 Phase A（#1062）",
-    "builtAt": "2026-12-17T01:03:23Z",
+    "builtAt": "2026-12-17T01:13:38Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1085/",
     "apps": [
         "engine",
