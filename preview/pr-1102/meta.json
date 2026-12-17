@@ -1,8 +1,8 @@
 {
     "pr": 1102,
-    "sha": "1ff7ee01c3396cdeae8c7fb394033d40d5792c61",
+    "sha": "40070407f8d59fa7df2378b9b4ab0a3238e77442",
     "title": "feat(virtual-mesh): 核心冲刺 A 渲染/素材/画质对齐 VM（GTAO/2048 阴影/真实 PBR+AVIF）",
-    "builtAt": "2026-12-17T19:08:28Z",
+    "builtAt": "2026-12-17T19:35:30Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1102/",
     "apps": [
         "engine"
