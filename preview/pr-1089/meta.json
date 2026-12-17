@@ -1,0 +1,17 @@
+{
+    "pr": 1089,
+    "sha": "e24b62239163fbfdd361bf343b4347206b74d73f",
+    "title": "feat(virtual-mesh): 添加 Phase B 贴图世界包与元数据压缩",
+    "builtAt": "2026-12-17T04:17:59Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1089/",
+    "apps": [
+        "engine"
+    ],
+    "targets": [
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshWorldDemo.html"
+        }
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
