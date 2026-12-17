@@ -1,8 +1,8 @@
 {
     "pr": 1095,
-    "sha": "f3ef19a4a457eae8347a8aca01f1f3b9fb858b5c",
+    "sha": "fbf0ff1afc56140310700eff33d92c975fc9d66f",
     "title": "feat(virtual-mesh): #1060 Phase C 贴图/GPU 直传与 mip/AVIF·WTX1",
-    "builtAt": "2026-12-17T08:47:10Z",
+    "builtAt": "2026-12-17T09:16:06Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1095/",
     "apps": [
         "engine"
