@@ -1,8 +1,8 @@
 {
     "pr": 1103,
-    "sha": "33777265d31742da45e15392d449db873b8d4c47",
+    "sha": "3577a2515e5aec51f455fe2434187f928963d12d",
     "title": "feat(virtual-mesh): #1059 Phase E 世界流式 gap planner 与跨 slice 合并",
-    "builtAt": "2026-12-17T22:45:54Z",
+    "builtAt": "2026-12-17T22:47:47Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1103/",
     "apps": [
         "engine"
