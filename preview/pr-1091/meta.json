@@ -1,0 +1,21 @@
+{
+    "pr": 1091,
+    "sha": "0841ca3d05f0a50f109ac58d65f83045c9a4cdf1",
+    "title": "feat(virtual-mesh): 流式加载 Phase B（多资产/共享池/ghost bypass/feedback 降频/10M+ 实测）",
+    "builtAt": "2026-12-17T05:31:14Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1091/",
+    "apps": [
+        "engine"
+    ],
+    "targets": [
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshStreamingDemo.html"
+        },
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshWorldDemo.html"
+        }
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
