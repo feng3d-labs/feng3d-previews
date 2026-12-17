@@ -1,8 +1,8 @@
 {
     "pr": 1091,
-    "sha": "0841ca3d05f0a50f109ac58d65f83045c9a4cdf1",
+    "sha": "02b8d0a37a1fffe2bb56c59a811cba30a1551456",
     "title": "feat(virtual-mesh): 流式加载 Phase B（多资产/共享池/ghost bypass/feedback 降频/10M+ 实测）",
-    "builtAt": "2026-12-17T05:31:14Z",
+    "builtAt": "2026-12-17T05:46:57Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1091/",
     "apps": [
         "engine"
