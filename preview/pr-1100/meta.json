@@ -1,8 +1,8 @@
 {
     "pr": 1100,
-    "sha": "2455463d52ea70eeae8f51cc06802756156e5ac9",
+    "sha": "4c8ddd81acb021c43f1c498348e9e43e1897a2b1",
     "title": "feat(virtual-mesh): #1061 Phase C 画质进阶（共享阴影/IBL/FXAA·MSAA/SSAO/间接分发/画布 usage/10M+ 门禁）",
-    "builtAt": "2026-12-17T16:42:17Z",
+    "builtAt": "2026-12-17T17:58:24Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1100/",
     "apps": [
         "engine"
