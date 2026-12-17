@@ -1,8 +1,8 @@
 {
     "pr": 1101,
-    "sha": "295d6fb994a113e633ddf04cfa4fd68d368476e3",
+    "sha": "c3be1c26976ab49b9249206c079072cbb082037a",
     "title": "feat(virtual-mesh): #1059 Phase D Worker 内 fetch/合并 Range 与紧预算 LOD 收敛",
-    "builtAt": "2026-12-17T18:53:22Z",
+    "builtAt": "2026-12-17T19:52:31Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1101/",
     "apps": [
         "engine"
