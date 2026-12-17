@@ -1,0 +1,21 @@
+{
+    "pr": 1098,
+    "sha": "796403043e7686e68d9e93710350c93681f96584",
+    "title": "feat(virtual-mesh): 流式加载 Phase C 统一 GPU 页池/自适应 ring/准入/共享解码池",
+    "builtAt": "2026-12-17T14:18:38Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1098/",
+    "apps": [
+        "engine"
+    ],
+    "targets": [
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshStreamingDemo.html"
+        },
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshWorldDemo.html"
+        }
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
