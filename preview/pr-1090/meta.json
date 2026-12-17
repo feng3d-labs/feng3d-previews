@@ -1,0 +1,13 @@
+{
+    "pr": 1090,
+    "sha": "6a84bfef5a72f964aadb4d9e9672b2325daa1c1b",
+    "title": "feat(editor): 虚拟几何编辑器集成 Phase B（主视口/导入/检查器/宿主 Range）",
+    "builtAt": "2026-12-17T05:01:36Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1090/",
+    "apps": [
+        "engine",
+        "editor"
+    ],
+    "targets": [],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
