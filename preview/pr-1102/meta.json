@@ -1,0 +1,17 @@
+{
+    "pr": 1102,
+    "sha": "6e0d107b899025426437f38af1b08ca71347a753",
+    "title": "feat(virtual-mesh): 核心冲刺 A 渲染/素材/画质对齐 VM（GTAO/2048 阴影/真实 PBR+AVIF）",
+    "builtAt": "2026-12-17T19:01:28Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1102/",
+    "apps": [
+        "engine"
+    ],
+    "targets": [
+        {
+            "app": "engine",
+            "entry": "src/renderer/VirtualMeshDemo.html"
+        }
+    ],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}
