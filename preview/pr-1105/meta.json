@@ -1,8 +1,8 @@
 {
     "pr": 1105,
-    "sha": "86c603911044a5052b8d8beb4b312d0ddcd9ccb5",
+    "sha": "d78b9d58fbaabf75a3855998c5e9a951e67076c1",
     "title": "feat(virtual-mesh): 贴图 BC mip Worker 与上传收尾（E2）",
-    "builtAt": "2026-12-17T23:47:22Z",
+    "builtAt": "2026-12-18T00:00:49Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1105/",
     "apps": [
         "engine"
