@@ -1,8 +1,8 @@
 {
     "pr": 1106,
-    "sha": "ee1fba35b4eaf7326f97cbe5f5f7ddda2a0b4ed9",
+    "sha": "a585fbdfa28da97f21c8b8d33184c01d0e95bdf2",
     "title": "feat(virtual-mesh): 世界运行时接入世界级规划与去重（Phase E2）",
-    "builtAt": "2026-12-18T00:25:48Z",
+    "builtAt": "2026-12-18T00:36:28Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1106/",
     "apps": [
         "engine"
