@@ -1,8 +1,8 @@
 {
     "pr": 1109,
-    "sha": "7626932deb5a5a74a1d02b80fa9126624015aa9b",
+    "sha": "a7892e31b11a27408f41f185174556c6626c5d49",
     "title": "feat(virtual-mesh): #1059 跨变换实例共享 Phase F（着色器实例变换 + 四流 GPU 共享）",
-    "builtAt": "2026-12-22T01:41:21Z",
+    "builtAt": "2026-12-22T02:07:39Z",
     "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1109/",
     "apps": [
         "engine"
