@@ -1,0 +1,14 @@
+{
+    "pr": 1120,
+    "sha": "22f5524e609674d008fe482337df29a87f3c4240",
+    "title": "feat(tsl): 统一 GLSL 生成并接入 WebGL1/2 能力分层（item213）",
+    "builtAt": "2026-12-23T14:20:20Z",
+    "url": "https://feng3d-labs.github.io/feng3d-previews/preview/pr-1120/",
+    "apps": [
+        "engine",
+        "webgpu",
+        "editor"
+    ],
+    "targets": [],
+    "generator": "feng3d/.github/workflows/pr-preview.yml"
+}

@@ -1,0 +1,1 @@
+import{K as u,X as r,Y as o}from"./WebGPU-BIasr-UE.js";function x(e,n){const t=new u;return t.toGLSL=()=>`${r().version===2?"texture":e instanceof o?"textureCube":"texture2D"}(${e.uniform.name}, ${n.toGLSL()})`,t.toWGSL=()=>`textureSample(${e.uniform.name}_texture, ${e.uniform.name}, ${n.toWGSL()})`,t.dependencies=[e,n],t}export{x as t};
